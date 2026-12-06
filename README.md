@@ -23,6 +23,13 @@ The application was developed as a team project for the Android Development cour
 
 Screenshots and demoes are available in the repository.
 
+<img width="405" height="940" alt="image" src="https://github.com/user-attachments/assets/21a3454d-e488-4d00-a94f-22d3d94dcdde" />
+
+
+<img width="404" height="934" alt="gif" src="https://github.com/user-attachments/assets/856ce2ea-b103-4639-bc66-75980921736d" />
+
+
+
 ## Key Features
 
 - **Account Management:** Parents or guardians can create an account using an email address and password.
